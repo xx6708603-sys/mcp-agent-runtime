@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-agent-runtime"
+version = "0.1.0"
+description = "Zero-dependency, embeddable MCP-style agent runtime: tool registry, guarded execution loop, memory, traces and deterministic replay."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+keywords = ["mcp", "agent", "runtime", "tools", "llm"]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
